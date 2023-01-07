@@ -47,7 +47,15 @@ Building for the Raspberry Pi is identical to building under Linux (specifically
 
 # macOS
 
-macOS (both Intel-based and ARM/Apple Silicon-based) should likely be able to compile Open Manifold, but this has not been properly tested due to a lack of available hardware. This also means macOS builds are less likely to be supported by the developers directly, at least at the moment. As you can probably guess, no [Xcode](https://developer.apple.com/xcode/) project files are provided.
+Although not very well-tested, macOS (both Intel-based and ARM/Apple Silicon-based) should be able to compile and run Open Manifold. SDL2 can be installed using the `brew` package manager:
+
+`brew install SDL2 SDL2_image SDL2_mixer`
+
+Note that `stdc++fs` does not exist on macOS, and as a result attempting to build with the default `make` command will throw an error unless you manually exclude it when calling `make`:
+
+`make LDFLAGS:="-lSDL2 -lSDL2_image -lSDL2_mixer"`
+
+As none of the current developers use or even own a Mac device, macOS builds are less likely to be supported by the developers directly, at least at the moment. No [Xcode](https://developer.apple.com/xcode/) project files are provided, either.
 
 # Release Package
 
