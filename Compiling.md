@@ -16,6 +16,8 @@ Note that the data in the `release` folder does not fall under the same license 
 
 [g++](https://gcc.gnu.org/) via [MinGW](https://osdn.net/projects/mingw/) is recommended for compiling. Building with [Visual Studio](https://visualstudio.microsoft.com/) has not been tested, and no project file for it is provided.
 
+Windows has a unique build property in the form of an icon resource; this file contains not only a built-in favicon for the program, but also some metadata information specific to Windows such as version numbers and copyright information. You can build this icon file using `make icon`; `make pkg` and `make zip` will automatically build this icon resource as well. This is not necessary for Open Manifold to run, but it does make the program look  nicer in File Explorer.
+
 The SDL2 runtime binaries must be copied into the same directory as the game executable in order to run, `make install` does this automatically if it detects it's running under Windows. These binaries are included in the `res/dll` folder, but can also be acquired from [SDL's website](https://www.libsdl.org/download-2.0.php) or compiled manually if desired.
 
 The required files are:
@@ -45,10 +47,12 @@ Building for the Raspberry Pi is identical to building under Linux (specifically
 
 # macOS
 
-macOS (both Intel-based and ARM/Apple Silicon-based) should be able to compile Open Manifold, but this has not been tested due to a lack of available hardware. As you can probably guess, no [Xcode](https://developer.apple.com/xcode/) project files are provided.
+macOS (both Intel-based and ARM/Apple Silicon-based) should likely be able to compile Open Manifold, but this has not been properly tested due to a lack of available hardware. This also means macOS builds are less likely to be supported by the developers directly, at least at the moment. As you can probably guess, no [Xcode](https://developer.apple.com/xcode/) project files are provided.
 
 # Release Package
 
-By calling `make` with the target of `pkg`, you can create a ZIP file used for release versions. The command will build a fresh executable, and then packages it into a ZIP file using [7zip](https://www.7-zip.org/). The ZIP will also include the contents of the `res/assets` folder, as well as a folder named `release` that contains game data (levels, default sounds, and the like). If ran under Windows, it also includes the SDL2 libraries, stored in `res/dll`.
+By calling `make` with the target of `zip`, you can create a ZIP file used for release versions. The command will build a fresh executable, and then packages it into a ZIP file using [7zip](https://www.7-zip.org/). The ZIP will also include the contents of the `res/assets` folder, as well as a folder named `release` that contains game data (levels, default sounds, and the like). If ran under Windows, it also includes the SDL2 libraries, stored in `res/dll`.
 
-Note that the `make pkg` target assumes it is running in a Bash shell; running `make pkg` in the Windows command line will not work.
+If you prefer using Github Actions or some other C/I solution that does not support uploading ZIP files directly, you can use `make pkg` as an alternative; this target skips the ZIP file creation step, leaving behind a folder named `release-tmp` instead. This method is what's used for Github Actions artifacts, and by extension official release binaries.
+
+Note that the `make zip` target assumes it is running in a Bash shell; running `make zip` in the Windows command line will not work.
