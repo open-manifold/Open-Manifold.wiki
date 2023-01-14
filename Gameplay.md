@@ -1,8 +1,8 @@
 # Controls
 
-Both keyboards and game controllers are supported. Currently, keyboard controls are fixed and cannot be remapped without using external programs. Most game controllers should work right out of the box, and gamepad remapping is supported via SDL2's [gamecontrollerdb.txt](https://raw.githubusercontent.com/gabomdq/SDL_GameControllerDB/master/gamecontrollerdb.txt); place it in the same directory as the game's executable if you want to use it.
+Both keyboards and game controllers are supported. Keyboard controls can be remapped by editing `config.json`; valid key values can be found [here](https://wiki.libsdl.org/SDL2/SDL_Keycode) under the "Key Name" table. Most game controllers should work right out of the box, and gamepad remapping is supported via SDL2's [gamecontrollerdb.txt](https://raw.githubusercontent.com/gabomdq/SDL_GameControllerDB/master/gamecontrollerdb.txt); place it in the same directory as the game's executable if you want to use it.
 
-Below is a chart showing what each key and/or button is mapped to. Note that the button(s) category assumes an Xbox 360-style controller layout.
+Below is a chart showing what each key and/or button is mapped to. Note that the button(s) column assumes an Xbox 360-style controller layout.
 
 <table>
 <tr>
