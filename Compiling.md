@@ -18,7 +18,7 @@ Note that the data in the `release` folder does not fall under the same license 
 
 Windows has a unique build property in the form of an icon resource; this file contains not only a built-in favicon for the program, but also some metadata information specific to Windows such as version numbers and copyright information. You can build this icon file using `make icon`; `make pkg` and `make zip` will automatically build this icon resource as well. This is not necessary for Open Manifold to run, but it does make the program look  nicer in File Explorer.
 
-The SDL2 runtime binaries must be copied into the same directory as the game executable in order to run, `make install` does this automatically if it detects it's running under Windows. These binaries are included in the `res/dll` folder, but can also be acquired from [SDL's website](https://www.libsdl.org/download-2.0.php) or compiled manually if desired.
+The SDL2 runtime binaries must be copied into the same directory as the game executable in order to run, `make install` does this automatically if it detects it's running under Windows. These binaries are included in the `res/dll` folder, but can also be acquired from [SDL's website](https://www.libsdl.org/download-2.0.php) or compiled manually if desired. `libwinpthread-1` is part of [MinGW](https://www.mingw-w64.org/) and can be obtained using similar methods.
 
 The required files are:
 
@@ -29,6 +29,7 @@ The required files are:
   - libogg-0.dll
   - libvorbis-0.dll
   - libvorbisfile-3.dll
+- libwinpthread-1.dll
 
 # Linux
 
