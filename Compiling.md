@@ -30,6 +30,7 @@ The required files are:
   - libvorbis-0.dll
   - libvorbisfile-3.dll
 - libwinpthread-1.dll
+- zlib1.dll
 
 # Linux
 
