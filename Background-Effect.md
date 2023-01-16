@@ -1,4 +1,4 @@
-Within the header data of [level.json](level.json) is a parameter named `background_effect`. This parameter decides which background effect to use when the level is being played. Background effects are exactly what the name implies: visual effects that happen in the background. These effects are somewhat similar to visualizers in audo players, with the capability of reacting to both the player's actions and the progression of the level. 
+Within the header data of [level.json](level.json) is a parameter named `background_effect` (abbreviated "BGFX"). This parameter decides which background effect to use when the level is being played. Background effects are exactly what the name implies: visual effects that happen in the background. These effects are somewhat similar to visualizers in audo players, with the capability of reacting to both the player's actions and the progression of the level. 
 
 Currently, all of the background effects are hard-coded into the engine and are (mostly) not user-customizable, although some of them do change appearance depending on other data defined in the header such as `bg_color`.
 
