@@ -8,7 +8,7 @@ A bug report should contain all of the following:
 
 - Operating system or platform (Windows, MacOS, Linux, etc.)
 - Version number of Open Manifold. You can find this in the log (see below).
-- A brief, precise description of the problem in the title (e.g. "Game crashes with BPM values > 255", and not "Game is bugged")
+- A precise description of the problem in the title (e.g. "Game crashes with BPM values > 255", and not "Game is bugged")
 - Specific reproduction steps, if applicable. (e.g. "Step 1: enable X, Step 2: do Y, Step 3: observe Z")
 - If a custom level is involved in the bug, the level data in question should be included as well.
 
@@ -56,10 +56,12 @@ This usually happens when files are either missing or not in the expected locati
 * SDL2.dll
 * SDL2_image.dll
   * libpng16-16.dll
+  * zlib1.dll
 * SDL2_mixer.dll
   * libogg-0.dll
   * libvorbis-0.dll
   * libvorbisfile-3.dll
+* libwinpthread-1.dll
 
 Another common cause of this is a malformed configuration file. Try deleting (or renaming) `config.json` and then launch the game; Open Manifold will generate a new config file on startup.
 
