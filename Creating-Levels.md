@@ -26,7 +26,7 @@ Audio files **must** be in Ogg Vorbis (.ogg) format; the format was chosen as it
 
 For consistent volume levels, it is recommended to normalize your audio files to a peak of -2.4 dB; most DAWs have some way of achieving this (either at the time of render or by using a limiter on the master track), and it is also possible to do this [using FFMPEG](https://superuser.com/questions/323119/how-can-i-normalize-audio-using-ffmpeg).
 
-A level can also contain up to 11 sound effects to be played when certain actions are performed; if they aren't found, defaults will be used instead. These files are:
+A level can also contain up to 12 sound effects to be played when certain actions are performed; if they aren't found, defaults will be used instead. These files are:
 
 | Filename | Description |
 |----------|-------------|
@@ -40,7 +40,8 @@ A level can also contain up to 11 sound effects to be played when certain action
 | circle.ogg | Creating a circle |
 | triangle.ogg | Creating a triangle |
 | xplode.ogg | X-plode |
-| success.ogg | Completing a shape |
+| combo.ogg | #x Combo message |
+| success.ogg | Completing a shape (unused currently) |
 
 # Characters
 
