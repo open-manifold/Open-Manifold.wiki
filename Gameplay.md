@@ -27,7 +27,7 @@ Move Shape
 
 Confirm Menu Selection
 
-Place Shape (in Sandbox)
+Open Toolbar (in Sandbox)
 </td>
 </tr>
 <tr>
@@ -67,7 +67,7 @@ Confirm Menu Selection
 
 X-plode
 
-Change Color (in Sandbox)
+Place Shape (in Sandbox)
 </td>
 </tr>
 <tr>
@@ -96,4 +96,6 @@ Once a shape is successfully place, the player will receive points based on thei
 
 # Sandbox Mode
 
-Sandbox Mode is a mode that removes the rhythm aspects and allows a player to freely design their own faces at their leisure. The controls in this mode are slightly different from standard play; the X-Plode button now changes the color of the shape, and a shape can be placed at any time by pressing Start.
+Sandbox Mode is a mode that removes the rhythm aspects and allows a player to freely design their own faces at their leisure. Pressing the X-plode button in this mode will place a shape on the grid.
+
+By pressing the Start button, you can access a toolbar that can be used to further edit your creations. The toolbar can be used to do things such as change the color of the current shape, shuffle the colors and types of every shape that's already been placed, and export your creations as a JSON file.
