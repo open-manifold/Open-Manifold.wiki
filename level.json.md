@@ -170,6 +170,18 @@ The header defines information about the level, including authors, timing inform
 ]
 ```
 
+## comment
+
+**Description:** A comment or note from the level author. This parameter is explicitly ignored by the game and has zero effect on level behavior. This is useful for those editing level files manually, being provided as a standard way of marking specific shapes with notes.
+
+**Accepted Value:** A string.
+
+**Default Value:** N/A
+
+```json
+"comment": "Hello, World!"
+```
+
 # Shapes
 
 After the header, every following object is interpreted as being a **shape**. A shape contains the type of shape, its properties such as position and size, and some data that tells the game what to do with the shape during gameplay.
