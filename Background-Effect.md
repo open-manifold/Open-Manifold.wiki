@@ -8,7 +8,7 @@ Currently, all of the background effects are hard-coded into the engine and are 
 |----|-------------|
 | none | Solid black background. Used if `background_effect` isn't specified or the value it's set to doesn't correspond to an effect. |
 | solid | Solid background, with the color of a darker version of whatever `bg_color` is set to. |
-| tile | Plays a tiled animation at a constant rate, sourced from a level's `tile.png` file. `tile.png` should have a resolution such that the width is a multiple of the height (e.g. 256x64, where 256 is exactly 4 times 64, for 4 frames) and consist of square frames in left-to-right order, like a film strip. |
+| tile | Plays a tiled animation at a constant rate, sourced from a level's `tile.png` file. A `tile.json` file can also be added to specify frame order and sizes (see below). If `tile.json` isn't found, the game will try to generate its own frame data from the given `tile.png`. |
 | fire | A wall of squares that change color and velocity to resemble a basic fire effect. Whenever completing a phase, the squares massively increase in size before falling back down to normal, creating a "burst". |
 | checkerboard | A black-and-gray checkerboard that scrolls to the right. On every other beat, the gray squares alternately pulse between red and blue. |
 | conway | A white-and-pink 32x32 grid of squares that covers the screen. This grid is randomly filled with squares on level start and runs one iteration of [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life) on every beat. |
@@ -17,4 +17,29 @@ Currently, all of the background effects are hard-coded into the engine and are 
 | monitor | A dim solid-color background with a scrolling scanline overlay. Uses `bg_color` to determine the background color. Whenever completing a phase, static noise will fill the screen. |
 | starfield | A scrolling field of stars of varying colors that also occasionally blink on and off, modelled after a similar effect found in several early 1980s arcade games. |
 | wave | A light solid-color background with two transparent waves that scroll and overlap each-other. Uses `bg_color` to determine the background color. |
+| lasers | Three bright green lasers that move around the screen at slightly different rates, complete with a trailing effect. The speed of the lasers and the intensity of the trailing effect briefly speed up whenever completing a phase. |
 
+# tile.json
+`tile.json` is a file that can be included in levels that use the `tile` background effect. It specifies the frame data (frame order, X and Y coordinates, and frame size) for that level's tile image.
+
+`tile.json` consists of a single array filled with objects; the first object is treated as a header, while every object after that is read top-to-bottom as frame data. The frame data format is identical to the format in [character.json](Characters#characterjson): one frame consists of an object with four integer values to specify coordinates and tile size:
+
+```json
+{"x":0, "y":0, "w":32, "h":32}
+```
+
+Below is an example of a valid `tile.json` file. Note the header's data is a placeholder; as of this writing, there are no parameters in the header, but since it still needs to be present, dummy data has been added so the file remains valid.
+
+```json
+[
+    {"this_space": "intentionally_blank"},
+    {"x":0,  "y":0,"w":16,"h":16},
+    {"x":16,  "y":0,"w":16,"h":16},
+    {"x":32,  "y":0,"w":16,"h":16},
+    {"x":48,  "y":0,"w":16,"h":16},
+    {"x":64,  "y":0,"w":16,"h":16},
+    {"x":80,  "y":0,"w":16,"h":16},
+    {"x":96,  "y":0,"w":16,"h":16},
+    {"x":112,  "y":0,"w":16,"h":16}
+]
+```
