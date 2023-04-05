@@ -10,8 +10,8 @@ The files that make up a level are:
 |----------|-------------|
 | level.json | Main level data, contains shape data and timing info |
 | song.ogg | Song that plays during level |
-| \[various\].ogg | Sound effects that play during level, 11 total |
-| tile.png | Tile graphic used in some background effects |
+| \[various\].ogg | Sound effects that play during level (see below) |
+| tile.png / tile.json | Tile data used in some background effects |
 | character.json / character.png | Character data |
 
 # level.json
