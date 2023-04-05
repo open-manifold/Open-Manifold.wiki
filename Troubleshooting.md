@@ -7,7 +7,7 @@ Before creating a new issue, first check [Common Issues](#common-issues) below a
 A bug report should contain all of the following:
 
 - Operating system or platform (Windows, MacOS, Linux, etc.)
-- Version number of Open Manifold. You can find this in the log (see below).
+- Version number of Open Manifold. You can find this on the bottom-left corner of the title screen or in the log file (see below).
 - A precise description of the problem in the title (e.g. "Game crashes with BPM values > 255", and not "Game is bugged")
 - Specific reproduction steps, if applicable. (e.g. "Step 1: enable X, Step 2: do Y, Step 3: observe Z")
 - If a custom level is involved in the bug, the level data in question should be included as well.
@@ -16,7 +16,7 @@ Note that this applies to _bug reports_; feature requests (e.g. "Add toggle for 
 
 # Logs
 
-When reporting a bug, it's a good idea to include a log file to more closely pinpoint what went wrong. Open Manifold can write a log to file when ran with the command line argument `-l`:
+When reporting a bug, it's a good idea to include a log file to more closely pinpoint what went wrong. Open Manifold can write a log file when ran with the command line argument `-l`:
 
 ```
 > OpenManifold.exe -l
