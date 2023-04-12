@@ -12,7 +12,7 @@ The files that make up a level are:
 | song.ogg | Song that plays during level |
 | \[various\].ogg | Sound effects that play during level (see below) |
 | tile.png / tile.json | Tile data used in some background effects |
-| character.json / character.png | Character data |
+| character.png / character.json | Character data |
 
 # level.json
 
