@@ -12,9 +12,10 @@ The total resolution of the file and each pose is entirely up to the creator, bu
 
 ## character.json
 
-character.json is a text file that contains animation frame data for the character. It consists of a single JSON array which contains one nested array and ten objects:
+character.json is a text file that contains animation frame data for the character. It consists of a single JSON array which contains a header, one nested array and ten objects:
 ```json
 [
+    {"scale_mode": "nearest"},
     {"frames":[
         {"x":0,  "y":0,"w":128,"h":128},
         {"x":128,"y":0,"w":128,"h":128},
@@ -36,6 +37,7 @@ character.json is a text file that contains animation frame data for the charact
 
 character.json must be laid out in a fixed order. Each object (and the array) corresponds to a given pose the character can take. The order is:
 
+- Header
 - Idle
 - Move Up
 - Move Left
@@ -48,8 +50,23 @@ character.json must be laid out in a fixed order. Each object (and the array) co
 - Scale Up
 - Scale Down
 
+# Header
+The first entry in the array is treated as a header rather than frame data. Currently, the header only contains one parameter.
+
+## scale_mode
+
+**Description:** The scaling algorithim to use when displaying the character.
+
+**Accepted Value:** A string containing either "linear" (for linear scaling) or "nearest" (for nearest-neighbor scaling).
+
+**Default Value:** "linear"
+
+```json
+"scale_mode": "linear"
+```
+
 # Frame Entry
-All eleven entries use the same format for their frame data: an object that contains four values that define a bounding box for a given frame. The four values are the box's X and Y coordinates for the top-left corner, and the width and height of that box in pixels:
+All eleven frame entries use the same format for their frame data: an object that contains four values that define a bounding box for a given frame. The four values are the box's X and Y coordinates for the top-left corner, and the width and height of that box in pixels:
 
 ```json
 {"x":0, "y":0, "w":128, "h":128}
