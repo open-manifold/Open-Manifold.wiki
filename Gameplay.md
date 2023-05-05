@@ -87,13 +87,13 @@ Place Shape (in Sandbox)
 
 Open Manifold is a two-dimensional rhythm game where the objective is to manipulate geometric shapes to the beat of a song in order to create a drawing or "face". These shapes come in three types (circle, square, and triangle) and can be moved and scaled on a 15x15 grid. There is also a fourth "shape", known as an **X-Plode**, that acts as a stalling or no-op move.
 
-The game alternates between two main "phases", referred to as the "**call**" and "**response**" phases respectively. In the call phase, the computer player will place a shape and move it into position. Once the shape has reached its place and the song changes into the second measure, the response phase begins and the player is given control. The player must place their own shape and move it into the correct position in order to progress. How exactly they do this is up to them; they can choose to copy the CPU player's movements verbatim, expand upon the CPU's movements and fill in blank gaps, or simply take their own route altogether.
+The game alternates between two main "phases". In the first phase, the computer player will place a shape and move it into position. Once the shape has reached its place and the song changes into the second measure, the second phase begins and the player is given control. The player must place their own shape and move it into the correct position in order to progress. How exactly they do this is up to them; they can choose to copy the CPU player's movements verbatim, expand upon the CPU's movements and fill in blank gaps, or simply take their own route altogether.
 
 The player also has a life meter; this meter starts at 100%, and if a shape isn't moved to the right spot in time, a 25% life penalty is given. When the life meter drops to 0%, the level will be failed and the game will end. Life can be replenished by correctly positioning shapes; each matched shape gives 5% life.
 
 ## Scoring
 
-Once a shape is successfully place, the player will receive points based on their movements relative to the CPU. For every move that maches the CPU (aside from standing still), they will be awarded 100 points; for every _additional_ move done by the player, they will be awarded 50 points (25 if said new move is an X-plode). This value also gets multiplied by a combo amount that increases by 1 for each successive shape placed. Missing a shape drops the combo count back to zero.
+Once a shape is successfully placed, the player will receive points based on their movements relative to the CPU. For every move that maches the CPU (aside from standing still), they will be awarded 100 points; for every _additional_ move done by the player, they will be awarded 50 points (25 if said new move is an X-plode). This value also gets multiplied by a combo amount that increases by 1 for each successive shape placed. Missing a shape drops the combo count back to zero.
 
 # Sandbox Mode
 
