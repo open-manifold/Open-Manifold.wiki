@@ -18,6 +18,7 @@ Currently, all of the background effects are hard-coded into the engine and are 
 | starfield | A scrolling field of stars of varying colors that also occasionally blink on and off, modelled after a similar effect found in several early 1980s arcade games. |
 | wave | A light solid-color background with two transparent waves that scroll and overlap each-other. Uses `bg_color` to determine the background color. |
 | lasers | Three bright green lasers that move around the screen at slightly different rates, complete with a trailing effect. The speed of the lasers and the intensity of the trailing effect briefly speed up whenever completing a phase. |
+| bigbang | A few hundred grayscale lines arranged in a circle shape that move around and create some interesting patterns, including a moire effect. |
 
 # tile.json
 `tile.json` is a file that can be included in levels that use the `tile` background effect. It specifies the frame data (frame order, X and Y coordinates, and frame size) for that level's tile image, as well as some options on how to handle the animation.
