@@ -1,18 +1,6 @@
-If you're having a problem with Open Manifold, you can report it to the [issues page](https://github.com/open-manifold/Open-Manifold/issues).
+If you're having a problem with Open Manifold, you can report it to the [issues page](https://github.com/open-manifold/Open-Manifold/issues)!
 
-Before creating a new issue, first check [Common Issues](#common-issues) below and see if your problem is there. If it isn't, make sure to check whether or not your problem has already been reported before filing a new issue.
-
-# Bug Report Requirements
-
-A bug report should contain all of the following:
-
-- Operating system or platform (Windows, MacOS, Linux, etc.)
-- Version number of Open Manifold. You can find this on the bottom-left corner of the title screen or in the log file (see below).
-- A precise description of the problem in the title (e.g. "Game crashes with BPM values > 255", and not "Game is bugged")
-- Specific reproduction steps, if applicable. (e.g. "Step 1: enable X, Step 2: do Y, Step 3: observe Z")
-- If a custom level is involved in the bug, the level data in question should be included as well.
-
-Note that this applies to _bug reports_; feature requests (e.g. "Add toggle for ABC") and other issues do not have these requirements.
+Before creating a new issue, first check [Common Issues](#common-issues) below and see if your problem is there. If it isn't, make sure to check whether or not your problem has already been reported via Github's issue search before filing a new one.
 
 # Logs
 
@@ -65,6 +53,37 @@ This usually happens when files are either missing or not in the expected locati
 
 Another common cause of this is a malformed configuration file. Try deleting (or renaming) `config.json` and then launch the game; Open Manifold will generate a new config file on startup.
 
-## The game crashes when trying to select a certain level
+## The game crashes when trying to select or play a certain level
 
 This usually means the [level.json](level.json) file is malformed, most likely the result of either missing commas/brackets, extra commas, or incorrect values for a parameter. The game will attempt to check for any errors in level.json and throw up an error screen if it finds any issues (printing said issue to the log), but Open Manifold is known to be quite picky, so ensure your JSON is properly formatted. You can use a JSON linter such as [this one](https://jsonlint.com/) to check for errors.
+
+## My browser/OS thinks the game is malware
+
+This is a false-positive, likely caused by the fact that Open Manifold is a new and therefore untrusted/unknown program by certain antimalware systems. (A similar problem affects other open-source programs, such as [Dolphin Emulator's update utility](https://dolphin-emu.org/blog/2019/11/07/dolphin-progress-report-october-2019/#windows-defender-yelling-at-a-cloud-ai)) Depending on what you're using, either grant an exception to `OpenManifold.exe` or disable the antimalware in question altogether.
+
+## My custom/installed levels aren't showing up
+
+This usually means you haven't placed your levels into the right location. Open Manifold expects a very specific layout of level data; a given level should be a folder placed in the `assets/levels` directory and contain, at the very least, a `level.json` and `song.ogg` file like so:
+
+```
+Open-Manifold/
+└── assets/
+    └── levels/
+        └── My Cool Level/
+            ├── level.json
+            ├── song.ogg
+            └── etc.
+```
+
+Subdirectories are not read by the game, so for example this _won't_ work:
+
+```
+Open-Manifold/
+└── assets/
+    └── levels/
+        └── My Levels/
+            └── My Cool Level/
+                ├── level.json
+                ├── song.ogg
+                └── etc.
+```
