@@ -6,9 +6,9 @@
 ### Configuration
 
 * [Creating Levels](Creating-Levels)
-* [level.json](level.json)
-* [Background Effect](Background-Effect)
-* [Characters](Characters)
+  * [level.json](level.json)
+  * [Background Effect](Background-Effect)
+  * [Characters](Characters)
 
 ### Support
 
