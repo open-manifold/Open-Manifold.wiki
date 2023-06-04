@@ -143,11 +143,11 @@ The header defines information about the level, including authors, timing inform
 
 ## color_table
 
-**Description:** <span dir="">A color palette to be used by both shapes and the background. This is an array that can contain up to sixteen colors, represented in hex-code format in either three-digit or six-digit form (such as “#123456” and “#abc”).</span>
+**Description:** A color palette to be used by both shapes and the background.
 
-**Accepted Value:** An array containing up to 16 text strings, which themselves contain hex-colors. Invalid strings are replaced with a magenta color (#F0F). Arrays with less than 16 strings are padded with the default values.
+**Accepted Value:** An array containing up to 16 text strings, which themselves contain hex-colors. Hex colors must begin with a `#` character followed by either three or six hexadecimal (0-F) digits. Invalid strings are replaced with a magenta color (#F0F). Arrays with less than 16 strings are padded with the default values.
 
-**Default Value:** A version of the <span dir="">the </span>[CGA 16-color palette](https://en.wikipedia.org/wiki/Color_Graphics_Adapter#Color_palette).
+**Default Value:** A version of the [CGA 16-color palette](https://en.wikipedia.org/wiki/Color_Graphics_Adapter#Color_palette).
 
 ```json
 "color_table": [
@@ -201,7 +201,7 @@ After the header, every following object is interpreted as being a **shape**. A 
 
 ## scale
 
-**Description:** The size of the shape. The shape's size will always grow and shrink from its center point and stretch in all directions to the edges of the squares in the grid; in other words, a value of <span dir="">1 means a shape fills 1 grid square, a 2 means a shape fills a 3x3 area of grid squares, a 3 fills a 5x5 area of grid squares, and so on.</span>
+**Description:** The size of the shape. The shape's size will always grow and shrink from its center point and stretch in all directions to the edges of the squares in the grid; in other words, a value of 1 means a shape fills 1 grid square, a 2 means a shape fills a 3x3 area of grid squares, a 3 fills a 5x5 area of grid squares, and so on.
 
 Note that Open Manifold does not necessarily require a scale value to be such that the entire shape is visible when taking its `x, y` values into account; e.g. a (14, 14) shape can _also_ have a high scale value; the portions of the shape that go beyond the grid's borders are cut off.
 
@@ -215,7 +215,7 @@ Note that Open Manifold does not necessarily require a scale value to be such th
 
 ## color
 
-**Description:** <span dir="">The color of the shape; more specifically, an index of the color as specified by the </span>`color_table`<span dir=""> parameter in the header. </span>If the value is set to 16, the color is instead treated as an eraser, deleting anything within the shape's region.
+**Description:** The color of the shape; more specifically, an index of the color as specified by the `color_table` parameter in the header. If the value is set to 16, the color is instead treated as an eraser, deleting anything within the shape's region.
 
 **Accepted Value:** A positive number between 0 and 16. Values above 16 get displayed as white, ignoring `color_table` altogether.
 
