@@ -7,6 +7,7 @@
 
 * [Creating Levels](Creating-Levels)
   * [level.json](level.json)
+  * [Playlists](Playlists)
   * [Background Effect](Background-Effect)
   * [Characters](Characters)
 
