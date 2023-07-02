@@ -49,6 +49,10 @@ Characters are the names for the "dancers" seen on the side of the grid during p
 
 See [Characters](Characters) for details.
 
+# Playlists
+
+Playlists are a way of organizing levels in an arbitrary order. They consist of a JSON file placed in `assets/levels`, rather than in the folder of a specific level. See [Playlists](Playlists) for details.
+
 # Tools
 
 As of this writing, there does not yet exist a dedicated tool for creating or editing Open Manifold level data specifically. As level data consists of standard formats, conventional editing tools should suffice as long as they support the formats used (PNG, OGG, JSON).
