@@ -11,6 +11,7 @@
   * [Playlists](Playlists)
   * [Background Effect](Background-Effect)
   * [Characters](Characters)
+* [Message of the Day](Message-of-the-Day)
 
 ### Support
 
