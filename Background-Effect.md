@@ -19,6 +19,8 @@ Currently, all of the background effects are hard-coded into the engine and are 
 | ![wave](https://github.com/open-manifold/Open-Manifold/assets/22881403/626ff492-631f-4ff7-b0b9-b30666b02270) | wave | A light solid-color background with two transparent waves that scroll and overlap each-other. Uses `bg_color` to determine the background color. |
 | ![lasers](https://github.com/open-manifold/Open-Manifold/assets/22881403/7218379a-5de0-479a-ba18-fc3bfce9b2b1) | lasers | Three bright green lasers that move around the screen at slightly different rates, complete with a trailing effect. The speed of the lasers and the intensity of the trailing effect briefly speed up whenever completing a phase. |
 | ![bigbang](https://github.com/open-manifold/Open-Manifold/assets/22881403/63d7361f-3cb1-4da6-bbc4-80fbc3d43e9a) | bigbang | A few hundred grayscale lines arranged in a circle shape that move around and create some interesting patterns, including a moire effect. |
+| ![kefrens](https://github.com/open-manifold/Open-Manifold/assets/22881403/a0e1202b-401b-444a-aeb8-550759f6b2f3) | kefrens | Several large vertical bars moving in a smooth, sine-wave-like pattern on a purple background. Named after _kefrens bars_, also sometimes called _copper bars_, a common demoscene effect.
+
 
 # tile.json
 `tile.json` is a file that can be included in levels that use the `tile` background effect. It specifies the frame data (frame order, X and Y coordinates, and frame size) for that level's tile image, as well as some options on how to handle the animation.
