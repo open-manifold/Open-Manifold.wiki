@@ -82,9 +82,9 @@ Place Shape (in Sandbox)
 </table>
 
 # Remapping
-If you find the default button layout uncomfortable, you can rebind them by going to the Options menu, then to Controller Settings. Select either **Rebind Keyboard** or **Rebind Controller** depending on your device of choice, and then Open Manifold will prompt you to remap for all 12 of the game's required inputs. You can press the Escape key if you want to skip binding or rebinding a particular input.
+If you find the default button layout uncomfortable, you can rebind them by going to the Options menu, then to Controller Settings. Select either **Rebind Keyboard** or **Rebind Controller** depending on your device of choice, and from there you can remap particular buttons. You can also select **Rebind All** to rebind all the inputs from top to bottom.
 
-![Screenshot of button remapping](https://github.com/open-manifold/Open-Manifold/assets/22881403/22e7a3c0-4d0f-4d10-a64a-29366e562a64)
+![Screenshot of button remapping](https://github.com/open-manifold/Open-Manifold/assets/22881403/619e428b-8cad-45b6-af32-a9c3b089298d)
 
 If you accidentally corrupt your input bindings, you can reset them in the Options menu as well with the **Reset Keyboard Binds** and **Reset Controller Binds** options. If for whatever reason you can't access either of those, as a last resort you can either delete or modify `config.json` to remove the faulty bindings, or replace them with these defaults:
 
